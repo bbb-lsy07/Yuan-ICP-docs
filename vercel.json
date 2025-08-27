@@ -3,17 +3,5 @@
   "outputDirectory": "docs/.vitepress/dist",
   "framework": "vitepress",
   "installCommand": "npm install",
-  "devCommand": "npm run docs:dev",
-  "builds": [
-    {
-      "src": "docs/.vitepress/dist/**",
-      "use": "@vercel/static"
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/docs/.vitepress/dist/$1"
-    }
-  ]
+  "devCommand": "npm run docs:dev"
 }
